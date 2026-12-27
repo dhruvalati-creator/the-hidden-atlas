@@ -1,0 +1,63 @@
+/* ==========================================================================
+   THE HIDDEN ATLAS — Design Tokens
+   Editorial print-inspired palette, typography, spacing, and motion scales
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Warm Archival Paper, Deep Forest, Charcoal Ink */
+  --bg-ivory: #f6f3ec;
+  --bg-ivory-soft: #faf8f3;
+  --bg-linen: #ede8dc;
+  --bg-parchment: #e4ddce;
+  --bg-forest: #1c3428;
+  --bg-forest-deep: #13251c;
+  --bg-forest-tint: #284637;
+
+  /* Ink & Neutrals */
+  --ink-charcoal: #1e201d;
+  --ink-slate: #484b44;
+  --ink-muted: #70726a;
+  --ink-ivory: #f6f3ec;
+  --ink-ivory-muted: rgba(246, 243, 236, 0.72);
+  --ink-ivory-faint: rgba(246, 243, 236, 0.48);
+
+  /* Earthy Secondary Accents */
+  --accent-terracotta: #9c5a3c;
+  --accent-terracotta-soft: rgba(156, 90, 60, 0.12);
+  --accent-ochre: #b08a4a;
+  --accent-moss: #3d5c49;
+
+  /* Hairlines & Surfaces */
+  --rule: rgba(30, 32, 29, 0.13);
+  --rule-strong: rgba(30, 32, 29, 0.28);
+  --rule-ivory: rgba(246, 243, 236, 0.18);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.35rem;
+  --text-xl: clamp(1.65rem, 2.4vw, 2.25rem);
+  --text-2xl: clamp(2.15rem, 3.6vw, 3.25rem);
+  --text-3xl: clamp(2.65rem, 5vw, 4.4rem);
+  --text-hero: clamp(2.85rem, 5.8vw, 5.25rem);
+
+  /* Layout & Rhythm */
+  --container-max: 1320px;
+  --container-narrow: 820px;
+  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --section-space: clamp(4.25rem, 8.5vw, 8.5rem);
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+  --duration-slow: 720ms;
+}
